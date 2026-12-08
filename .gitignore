@@ -1,0 +1,9 @@
+# Presupuestos a clientes: datos de terceros, no se suben al repositorio
+presupuestos/
+__pycache__/
+*.zip
+redes/_html/
+redes/_broll/
+redes/portadas.jpg
+redes/reels-cuadros.jpg
+redes/feed-mockup.jpg
