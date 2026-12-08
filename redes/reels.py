@@ -4,8 +4,8 @@ Uso:  python3 redes/reels.py        (requiere los clips en redes/_broll/, ver CL
 Genera redes/media/<id>-reel.mp4 y <id>-reel-tapa.jpg.
 
 Paleta por autor (grilla en damero):
-  José   -> azul noche #080E18 + dorado
-  Lorena -> verde inglés #16302A + dorado
+  Lorena -> azul (medalla LY) + dorado
+  José   -> verde (medalla JW) + dorado
   Ambos  -> alterna los dos por placa
 """
 import html
@@ -18,9 +18,31 @@ RAIZ = Path(__file__).resolve().parent
 sys.path.insert(0, str(RAIZ))
 from contenido import PUBLICACIONES  # noqa: E402
 
+# Reels del plan anterior (11/12 y 15/12), rehechos con este formato.
+EXTRA = [
+    {"id": "r1-poderes", "autor": "lorena", "formato": "reel",
+     "portada": ("2 poderes: general o especial", "Y el general no alcanza para vender"),
+     "placas": [
+         ("Poder especial", "Para uno o más negocios concretos. (Código Civil, art. 2054)"),
+         ("Poder general", "Para todos tus negocios, pero solo cubre actos de administración. (art. 2056)"),
+         ("Aunque diga \"libre administración\"", "Igual no alcanza para vender, hipotecar ni transigir."),
+         ("Poder expreso", "Para vender, el poder tiene que decirlo con todas las letras."),
+         ("Antes de firmar", "Decile a la escribana para qué lo necesitás."),
+     ]},
+    {"id": "r2-residencia", "autor": "jose", "formato": "reel",
+     "portada": ("Más de 183 días en Uruguay", "y pasás a ser residente fiscal"),
+     "placas": [
+         ("Cómo se cuentan", "Cada día que estás en el país, sin importar la hora en que entrás o salís."),
+         ("Ojo con los viajes", "Salidas de hasta 30 días corridos también suman, salvo certificado de residencia de otro país."),
+         ("No es la única forma", "Si tu cónyuge e hijos menores viven acá, o ganás más acá que en otro país."),
+         ("Por qué importa", "El residente paga IRPF; el no residente, IRNR."),
+         ("Antes del 31/12", "Si vivís entre dos países, hacé la cuenta."),
+     ]},
+]
+
 BROLL, OUT, TMP = RAIZ / "_broll", RAIZ / "media", RAIZ / "_html" / "reels"
 DORADO = "#C59E58"
-COLOR = {"jose": (8, 14, 24), "lorena": (22, 48, 42)}
+COLOR = {"lorena": (12, 26, 48), "jose": (16, 41, 29)}
 AUTOR = {
     "jose": ("Cr. José Wasiluk", "Contador · Punta del Este", "WhatsApp 095 218 191"),
     "lorena": ("Esc. Lorena Yasinsky", "Escribana · Punta del Este", "WhatsApp 098 376 873"),
@@ -35,6 +57,8 @@ CLIPS = {
     "13-emprendimiento-temporada": ["12922342_1080_1920_30fps"],
     "17-liquidacion-fin-temporada": ["16232965_1080_1920_60fps"],
     "18-preguntas-verano": ["15308557_1080_1920_24fps", "12922342_1080_1920_30fps"],
+    "r1-poderes": ["8814707-hd_1080_1920_25fps", "7579664-hd_1080_2048_25fps"],
+    "r2-residencia": ["7010560-hd_1080_1920_25fps", "13652990_1080_1920_60fps"],
 }
 CREDITOS = {
     "8556285-hd_1080_1920_30fps": "Peggy Anke",
@@ -46,6 +70,10 @@ CREDITOS = {
     "12922342_1080_1920_30fps": "Gaby Lopez",
     "16232965_1080_1920_60fps": "Seda Tunadağı",
     "15308557_1080_1920_24fps": "manu gvzman",
+    "8814707-hd_1080_1920_25fps": "Kampus Production",
+    "7579664-hd_1080_2048_25fps": "Tima Miroshnichenko",
+    "7010560-hd_1080_1920_25fps": "Tima Miroshnichenko",
+    "13652990_1080_1920_60fps": "Da Na",
 }
 D_HOOK, D_PLACA, D_CIERRE, FADE = 2.4, 2.3, 2.6, 0.25
 W, H = 1080, 1920
@@ -57,7 +85,7 @@ def rgba(c, a):
 
 def color_de(pub, i):
     if pub["autor"] == "ambos":
-        return COLOR["lorena"] if i % 2 else COLOR["jose"]
+        return COLOR["jose"] if i % 2 else COLOR["lorena"]
     return COLOR[pub["autor"]]
 
 
@@ -80,6 +108,8 @@ html,body{width:1080px;height:1920px;background:transparent;overflow:hidden;font
 .cta i{color:%(d)s;font-weight:400}
 .dato{font:500 46px/1.5 Inter;margin-top:50px}
 .caja{border:2px solid %(d)s;padding:34px 40px;margin-top:60px;font:600 50px Inter}
+.med{width:470px;margin-bottom:50px}
+.web{font:500 34px Inter;letter-spacing:4px;color:#cfc8ba;margin-top:34px}
 .marca{position:absolute;left:120px;bottom:200px;font:600 24px Inter;letter-spacing:6px;color:%(d)s;text-transform:uppercase}
 """ % {"d": DORADO}
 
@@ -113,10 +143,11 @@ def placas_html(pub):
                           f"<div class='f' style='justify-content:flex-end'><div class='num'>{i:02d}</div>"
                           f"<div class='tit'>{e(tt)}</div><div class='cuerpo'>{e(cu)}</div></div>"))
     out.append(pagina(color_de(pub, n + 1),
-                      f"<div class='f' style='justify-content:center'><div class='tag'>{e(area)}</div>"
+                      f"<div class='f' style='justify-content:center'><img class='med' src='file://{RAIZ}/medallas.png'>"
+                      f"<div class='tag'>{e(area)}</div>"
                       f"<div class='cta' style='margin-top:30px'>¿Te <i>ayudamos?</i></div>"
                       f"<div class='dato'>{e(nombre)}</div><div class='caja'>{e(tel)}</div>"
-                      f"<div class='dato' style='font-size:34px;opacity:.8'>Guardalo y compartilo con quien lo necesite.</div></div>",
+                      f"<div class='web'>wayauy.com</div></div>",
                       fuerte=True))
     return out
 
@@ -185,7 +216,7 @@ def main():
     solo = sys.argv[1] if len(sys.argv) > 1 else ""
     TMP.mkdir(parents=True, exist_ok=True)
     OUT.mkdir(exist_ok=True)
-    pubs = [p for p in PUBLICACIONES if p["formato"] == "reel" and p["id"].startswith(solo)]
+    pubs = [p for p in PUBLICACIONES + EXTRA if p["formato"] == "reel" and p["id"].startswith(solo)]
     trabajos, por_pub = [], {}
     for p in pubs:
         por_pub[p["id"]] = []

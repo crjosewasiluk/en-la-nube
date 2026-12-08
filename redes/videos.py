@@ -39,10 +39,7 @@ def main():
     MEDIA.mkdir(exist_ok=True)
     for png in sorted(HTML.glob("*.png")):
         Image.open(png).convert("RGB").save(MEDIA / (png.stem + ".jpg"), quality=90)
-    for pub in PUBLICACIONES:
-        if pub["formato"] == "reel":
-            reel(pub)
-            print("reel", pub["id"])
+    # Los reels ahora salen de reels.py (video de fondo); acá solo se pasan las placas a JPG.
 
 
 if __name__ == "__main__":

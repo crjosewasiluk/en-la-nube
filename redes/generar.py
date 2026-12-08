@@ -13,6 +13,8 @@ sys.path.insert(0, str(RAIZ))
 from contenido import PUBLICACIONES, HISTORIAS_FECHAS  # noqa: E402
 
 TINTA, DORADO, CREMA, OSCURO = "#080C15", "#B8955A", "#F5F0E6", "#141821"
+# Color por autor, tomado de sus medallas: Lorena azul (LY), José verde (JW).
+FONDO = {"lorena": "#0C1A30", "jose": "#10291D", "ambos": TINTA}
 AUTORES = {
     "lorena": ("Esc. Lorena Yasinsky", "Notarial", "WhatsApp 098 376 873"),
     "jose": ("Cr. José Wasiluk", "Contable y fiscal", "WhatsApp 095 218 191"),
@@ -59,7 +61,7 @@ def portada(pub, w, h, vertical):
     pad = "220px 90px 300px" if vertical else "90px 90px"
     pista = "" if vertical else "<span>Deslizá →</span>"
     return pagina(w, h, pad, f"""
-<div class='f osc' style='padding:{pad}'><div class='esq'></div>
+<div class='f osc' style='padding:{pad};background:{FONDO[pub["autor"]]}'><div class='esq'></div>
  {marca()}<div class='regla'></div>
  <div style='flex:1;display:flex;flex-direction:column;justify-content:center'>
   <div class='tit' style='font-size:{tt}px'>{esc(t)}</div>
@@ -72,7 +74,7 @@ def portada(pub, w, h, vertical):
 def placa(pub, i, total, titulo, texto, w, h, vertical):
     pad = "220px 90px 320px" if vertical else "90px 90px"
     return pagina(w, h, pad, f"""
-<div class='f cla' style='padding:{pad}'>
+<div class='f cla' style='padding:{pad};border-left:18px solid {FONDO[pub["autor"]]}'>
  {marca()}<div class='regla'></div>
  <div style='flex:1;display:flex;flex-direction:column;justify-content:center'>
   <div class='num' style='font-size:150px'>{i:02d}</div>
@@ -87,7 +89,7 @@ def cierre(pub, w, h, vertical):
     nombre, area, tel = AUTORES[pub["autor"]]
     pad = "220px 90px 320px" if vertical else "90px 90px"
     return pagina(w, h, pad, f"""
-<div class='f osc' style='padding:{pad}'><div class='esq'></div>
+<div class='f osc' style='padding:{pad};background:{FONDO[pub["autor"]]}'><div class='esq'></div>
  {marca()}<div class='regla'></div>
  <div style='flex:1;display:flex;flex-direction:column;justify-content:center'>
   <div class='tit' style='font-size:92px'>¿Te ayudamos?</div>
@@ -103,9 +105,10 @@ def cierre(pub, w, h, vertical):
 def historia(autor, n, titulo, texto, oscura):
     nombre, area, _ = AUTORES[autor]
     clase = "osc" if oscura else "cla"
+    fondo = f"background:{FONDO[autor]}" if oscura else f"border-left:18px solid {FONDO[autor]}"
     pad = "240px 90px 360px"
     return pagina(1080, 1920, pad, f"""
-<div class='f {clase}' style='padding:{pad}'>{"<div class='esq'></div>" if oscura else ""}
+<div class='f {clase}' style='padding:{pad};{fondo}'>{"<div class='esq'></div>" if oscura else ""}
  {marca()}<div class='regla'></div>
  <div style='flex:1;display:flex;flex-direction:column;justify-content:center'>
   <div class='tit' style='font-size:{96 if len(titulo) < 26 else 84}px'>{esc(titulo)}</div>
