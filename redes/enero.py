@@ -9,7 +9,7 @@ PIEZAS = [
   "rotulo": "Compraventas · Punta del Este", "titulo": "Antes de señar\n*una casa.*",
   "bajada": "Cinco cosas para revisar antes de transferir.",
   "placas": [
-   ("La seña", "La seña no te hace dueño.", "El dominio se transmite con la escritura pública inscripta en el Registro."),
+   ("La seña", "La seña no te hace dueño.", "Pasás a serlo con la escritura de compraventa, que después se inscribe en el Registro."),
    ("Quién vende", "Que el vendedor sea el titular.", "Y que pueda vender. Se revisa el título."),
    ("Certificados", "Pedí los certificados registrales.", "Muestran embargos, hipotecas o interdicciones."),
    ("Deudas", "Contribución inmobiliaria al día.", "Y si es propiedad horizontal, también los gastos comunes."),
@@ -21,8 +21,8 @@ PIEZAS = [
   "placas": [
    ("Desde cuándo", "Desde el 1/1/2026 pagan IRPF.", "Ciertas rentas de capital del exterior de residentes fiscales. Ley 20.446."),
    ("Qué rentas", "Intereses, dividendos y ganancias.", "De inversiones directas o a través de entidades."),
-   ("La tasa", "La tasa general es 12 %.", "Puede ser 8 % cuando retiene un agente en Uruguay."),
-   ("Los anticipos", "Se pagan a comienzos de 2027.", "Los del segundo semestre de 2026. Si ya te retuvieron, no pagás anticipo."),
+   ("La tasa", "La tasa general es 12 %.", "La retención puede ser 8 % si un intermediario uruguayo custodia tus inversiones."),
+   ("Los anticipos", "Se pagan en febrero de 2027.", "Los del segundo semestre de 2026. Si ya te retuvieron, no pagás anticipo."),
    ("Qué hacer ahora", "Juntá los estados de cuenta de 2026.", "Los de todas tus inversiones del exterior.")],
   "cierre": ("Contador en Maldonado", JUNTOS, "Miramos qué está alcanzado y cuánto corresponde.")},
  {"id": "08-donacion-hijos", "autor": "lorena", "formato": "carrusel",
@@ -41,9 +41,9 @@ PIEZAS = [
   "placas": [
    ("El plazo", "Del 15/11/2026 al 30/4/2027.", "Los no residentes no pagan IVA en ciertas compras. Decreto 271/026."),
    ("Qué entra", "Gastronomía, eventos y autos.", "Restaurantes y bares, catering, fiestas y eventos, y alquiler de autos sin chofer."),
-   ("Cómo paga", "Con tarjeta emitida en el exterior.", "Es la condición para que se aplique."),
-   ("Si sos el comercio", "Facturás sin IVA e informás a la DGI.", "Código 413 en régimen general, 423 en IVA mínimo."),
-   ("Ojo", "Facturá por separado lo que no entra.", "Así el beneficio queda solo en lo que corresponde.")],
+   ("Cómo paga", "Con tarjeta emitida en el exterior.", "O con transferencia desde el exterior. Y tiene que pagar el total así."),
+   ("Si sos el comercio", "Facturás por el total, sin descuento.", "La rebaja la hace después la administradora de la tarjeta."),
+   ("Ojo", "No mezcles todo en una factura.", "Si va junto con algo que no entra, se pierde el beneficio.")],
   "cierre": ("Contador en Maldonado", "¿Dudas con tu *facturación?*", "Escribinos y revisamos cómo estás facturando la temporada.")},
  {"id": "10-auto-usado", "autor": "lorena", "formato": "reel",
   "rotulo": "Automotores · Maldonado", "titulo": "¿Comprás un\n*auto usado?*",
@@ -131,8 +131,8 @@ PIEZAS = [
   "placas": [
    ("Viajes", "¿Mi hijo viaja con un poder general?", "No. Para el permiso de menor no se aceptan poderes generales."),
    ("Alquileres", "¿La DGI ve mis alquileres de Airbnb?", "Sí. Desde julio de 2026 las plataformas informan cada trimestre."),
-   ("Compraventas", "¿Con la seña ya soy dueño?", "No. Recién con la escritura inscripta en el Registro."),
-   ("Turistas", "¿El turista paga IVA en el restorán?", "No, si es no residente y paga con tarjeta del exterior. Hasta el 30/4/2027."),
+   ("Compraventas", "¿Con la seña ya soy dueño?", "No. Recién con la escritura de compraventa, que después se inscribe."),
+   ("Turistas", "¿El turista paga IVA en el restorán?", "Se le descuenta si es no residente y paga con tarjeta del exterior. Hasta el 30/4/2027."),
    ("Sueldos", "¿Al zafral le toca aguinaldo?", "Sí, proporcional. También licencia y salario vacacional.")],
   "cierre": ("Escribanía y contaduría", "¿Te quedó *otra?*", "Escribinos y la vemos.")},
 ]

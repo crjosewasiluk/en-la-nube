@@ -184,7 +184,7 @@ Con esto el cierre sale más rápido y la declaración de IRAE se arma sobre nú
         "id": "06-antes-de-senar", "fecha": "2026-12-30", "autor": "lorena", "formato": "reel",
         "portada": ("Antes de señar una casa", "Lo que tenés que revisar"),
         "placas": [
-            ("La seña no te hace dueño", "El dominio se transmite con la escritura pública inscripta en el Registro."),
+            ("La seña no te hace dueño", "Pasás a serlo con la escritura de compraventa, que después se inscribe en el Registro."),
             ("¿Quién vende?", "Que el vendedor sea el titular y pueda vender. Se revisa el título."),
             ("Certificados registrales", "Muestran embargos, hipotecas o interdicciones sobre el inmueble y el vendedor."),
             ("Deudas del inmueble", "Contribución inmobiliaria al día y, si es propiedad horizontal, gastos comunes."),
@@ -192,7 +192,7 @@ Con esto el cierre sale más rápido y la declaración de IRAE se arma sobre nú
         ],
         "texto": """Encontraste la casa en Punta y te piden una seña. Antes de transferir, revisá esto.
 
-La seña o reserva no te hace dueño. En Uruguay, el dominio se transmite con la escritura pública inscripta en el Registro de la Propiedad.
+La seña o reserva no te hace dueño. Pasás a serlo con la escritura de compraventa, que después se inscribe en el Registro de la Propiedad.
 
 Antes de pagar:
 1. Que el vendedor sea el titular y pueda vender. Se estudia el título.
@@ -208,7 +208,7 @@ Y si el pago va a ser en cuotas, la promesa de compraventa se puede inscribir en
 
 #Compraventa #Seña #Escribania #PuntaDelEste #Uruguay""",
         "historias": [
-            ("¿Estás por señar?", "La seña no te hace dueño. La escritura inscripta, sí."),
+            ("¿Estás por señar?", "La seña no te hace dueño. La escritura de compraventa, sí."),
             ("Antes de transferir", "Título, certificados registrales y deudas del inmueble."),
             ("Consultanos antes", "Mirá el último reel o escribinos al 098 376 873."),
         ],
@@ -221,7 +221,7 @@ Y si el pago va a ser en cuotas, la promesa de compraventa se puede inscribir en
             ("Desde el 1/1/2026", "Los residentes fiscales pagan IRPF por ciertas rentas de capital del exterior. (Ley 20.446)"),
             ("Qué rentas", "Intereses, dividendos y ganancias de inversiones en el exterior, directas o a través de entidades."),
             ("La tasa", "12%. Puede ser 8% cuando retiene un agente en Uruguay."),
-            ("Los anticipos", "Los del segundo semestre de 2026 se pagan a comienzos de 2027. Si ya te retuvieron, no pagás anticipo."),
+            ("Los anticipos", "Los del segundo semestre de 2026 se pagan en febrero de 2027. Si ya te retuvieron, no pagás anticipo."),
             ("Qué hacer ahora", "Juntá los estados de cuenta de 2026 de tus inversiones del exterior."),
         ],
         "texto": """Si sos residente fiscal en Uruguay y tenés inversiones afuera, 2026 fue el primer año en que esas rentas pagan IRPF.
@@ -229,8 +229,8 @@ Y si el pago va a ser en cuotas, la promesa de compraventa se puede inscribir en
 Desde el 1º de enero de 2026 (Ley 20.446 y su reglamentación), el IRPF alcanza ciertas rentas de capital obtenidas en el exterior: intereses, dividendos y ganancias de inversiones, sea en forma directa o a través de entidades.
 
 • Tasa general: 12%.
-• Puede bajar a 8% cuando la retención la hace un agente residente en Uruguay.
-• Los anticipos de las rentas del segundo semestre de 2026 se pagan a comienzos de 2027. Si un agente ya te retuvo, no pagás anticipo.
+• La retención puede ser del 8% si un intermediario uruguayo custodia tus inversiones y te paga las rentas.
+• Los anticipos de las rentas del segundo semestre de 2026 se pagan en febrero de 2027. Si un agente ya te retuvo, no pagás anticipo.
 
 Qué hacer ahora: juntá los estados de cuenta de 2026 de tus cuentas e inversiones del exterior. Con eso vemos qué está alcanzado y cuánto corresponde.
 
@@ -289,10 +289,10 @@ Fuente: DGI, "Transmisión de inmueble mediante donación"; Código Civil.
             ("Hasta el 30/4/2027", "Los no residentes no pagan IVA en ciertas compras desde el 15/11/2026. (Decreto 271/026)"),
             ("Qué entra", "Gastronomía (restaurantes, bares), catering, fiestas y eventos, y alquiler de autos sin chofer."),
             ("Cómo paga", "Con tarjeta emitida en el exterior."),
-            ("Si sos el comercio", "Facturás sin IVA esas operaciones e informás a la DGI: código 413 en régimen general, 423 en IVA mínimo."),
+            ("Si sos el comercio", "Facturás por el total, sin descuento. La rebaja la hace después la administradora de la tarjeta."),
             ("Ojo", "Facturá por separado lo que no entra en el beneficio."),
         ],
-        "texto": """¿Tenés un restorán, un bar o alquilás autos en Punta? Hasta el 30 de abril los turistas no pagan IVA. Esto es lo que tenés que saber.
+        "texto": """¿Tenés un restorán, un bar o alquilás autos en Punta? Hasta el 30 de abril hay IVA cero para turistas no residentes. Y no se factura como muchos creen.
 
 El Decreto 271/026 extiende la reducción total del IVA para personas físicas no residentes en operaciones realizadas entre el 15 de noviembre de 2026 y el 30 de abril de 2027.
 
@@ -301,9 +301,9 @@ Qué entra:
 • Catering, fiestas y eventos.
 • Alquiler de vehículos sin chofer.
 
-Condición: el turista no residente paga con tarjeta emitida en el exterior.
+Condición: el turista paga el total con tarjeta emitida en el exterior, o con transferencia desde el exterior a través de una entidad de cobranza uruguaya.
 
-Si sos el comercio: esas operaciones se facturan sin IVA y se informan a la DGI con el código 413 (régimen general) o 423 (IVA mínimo). Y facturá por separado lo que no entra en el beneficio.
+Si sos el comercio: emitís el comprobante por el total, a consumo final y sin descuento. La rebaja la aplica después la administradora de la tarjeta. Y facturá por separado lo que no entra: si va todo junto, se pierde el beneficio.
 
 ¿Tenés dudas con tu facturación de temporada? Escribinos.
 
@@ -593,8 +593,8 @@ Fuentes: MTSS; Ley 12.590.
         "placas": [
             ("¿Mi hijo viaja con un poder general?", "No. Para el permiso de menor no se aceptan poderes generales."),
             ("¿La DGI ve mis alquileres de Airbnb?", "Sí. Desde julio de 2026 las plataformas informan cada trimestre."),
-            ("¿Con la seña ya soy dueño?", "No. Recién con la escritura inscripta en el Registro."),
-            ("¿El turista paga IVA en el restorán?", "No, si es no residente y paga con tarjeta del exterior. Hasta el 30/4/2027."),
+            ("¿Con la seña ya soy dueño?", "No. Recién con la escritura de compraventa, que después se inscribe."),
+            ("¿El turista paga IVA en el restorán?", "Se le descuenta si es no residente y paga con tarjeta del exterior. Hasta el 30/4/2027."),
             ("¿Al zafral le toca aguinaldo?", "Sí, proporcional. Y licencia y salario vacacional."),
         ],
         "texto": """5 preguntas de verano, con respuesta corta. ¿Cuál te sirvió?
@@ -603,9 +603,9 @@ Fuentes: MTSS; Ley 12.590.
 
 2. ¿La DGI ve mis alquileres de Airbnb? Sí. Desde julio de 2026 las plataformas informan cada trimestre.
 
-3. ¿Con la seña ya soy dueño? No. Recién con la escritura pública inscripta en el Registro.
+3. ¿Con la seña ya soy dueño? No. Recién con la escritura de compraventa, que después se inscribe en el Registro.
 
-4. ¿El turista paga IVA en el restorán? No, si es no residente y paga con tarjeta emitida en el exterior. Hasta el 30 de abril de 2027.
+4. ¿El turista paga IVA en el restorán? Se le descuenta si es no residente y paga con tarjeta emitida en el exterior. Hasta el 30 de abril de 2027.
 
 5. ¿Al trabajador zafral le corresponde aguinaldo? Sí, proporcional. Y también licencia y salario vacacional.
 
