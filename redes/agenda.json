@@ -7,8 +7,11 @@
    "hora": "19:00",
    "autor": "lorena",
    "formato": "reel",
-   "estado": "pendiente",
-   "aviso": null,
+   "estado": "avisada",
+   "aviso": {
+    "hora": "2026-12-28T02:12:00Z",
+    "hilo": "1a2ba6a5f487c9f9"
+   },
    "texto": "Encontraste la casa en Punta y te piden una seña. Antes de transferir, revisá esto.\n\nLa seña o reserva no te hace dueño. Pasás a serlo con la escritura de compraventa, que después se inscribe en el Registro de la Propiedad.\n\nAntes de pagar:\n1. Que el vendedor sea el titular y pueda vender. Se estudia el título.\n2. Certificados registrales: muestran si hay embargos, hipotecas o interdicciones.\n3. Deudas: contribución inmobiliaria al día y, si es propiedad horizontal, gastos comunes.\n4. El documento de reserva tiene que decir precio, plazo para escriturar y qué pasa con la seña si alguien se arrepiente.\n\nY si el pago va a ser en cuotas, la promesa de compraventa se puede inscribir en el Registro (Ley 8.733) para protegerte frente a terceros.\n\n¿Estás por señar? Escribinos antes, no después.\n\nEsc. Lorena Yasinsky · Escribanía en Punta del Este · WhatsApp 098 376 873\n\n#Compraventa #Seña #Escribania #PuntaDelEste #Uruguay"
   },
   {
@@ -17,8 +20,11 @@
    "hora": "19:00",
    "autor": "jose",
    "formato": "reel",
-   "estado": "pendiente",
-   "aviso": null,
+   "estado": "avisada",
+   "aviso": {
+    "hora": "2026-12-28T02:12:00Z",
+    "hilo": "1a2ba6a5f487c9f9"
+   },
    "texto": "Si sos residente fiscal en Uruguay y tenés inversiones afuera, 2026 fue el primer año en que esas rentas pagan IRPF.\n\nDesde el 1º de enero de 2026 (Ley 20.446 y su reglamentación), el IRPF alcanza ciertas rentas de capital obtenidas en el exterior: intereses, dividendos y ganancias de inversiones, sea en forma directa o a través de entidades.\n\n• Tasa general: 12%.\n• La retención puede ser del 8% si un intermediario uruguayo custodia tus inversiones y te paga las rentas.\n• Los anticipos de las rentas del segundo semestre de 2026 se pagan en febrero de 2027. Si un agente ya te retuvo, no pagás anticipo.\n\nQué hacer ahora: juntá los estados de cuenta de 2026 de tus cuentas e inversiones del exterior. Con eso vemos qué está alcanzado y cuánto corresponde.\n\n¿Tenés inversiones afuera? Escribinos y lo revisamos.\n\nFuentes: Ley 20.446; DGI, \"IRPF: Rentas del exterior\"; EY Uruguay.\n\nCr. José Wasiluk · Contador en Maldonado y Punta del Este · WhatsApp 095 218 191\n\n#IRPF #RentasDelExterior #Impuestos #PuntaDelEste #Uruguay"
   },
   {
@@ -27,8 +33,11 @@
    "hora": "19:00",
    "autor": "lorena",
    "formato": "carrusel",
-   "estado": "pendiente",
-   "aviso": null,
+   "estado": "avisada",
+   "aviso": {
+    "hora": "2026-12-28T02:12:00Z",
+    "hilo": "1a2ba6a5f487c9f9"
+   },
    "texto": "Día de Reyes: ¿y si el regalo es una propiedad? Antes de donarle un inmueble a un hijo, mirá esto.\n\n1. Es una donación: se hace por escritura pública ante escribano y se inscribe en el Registro.\n\n2. Paga impuesto: la donación de un inmueble está gravada por el ITP (Impuesto a las Transmisiones Patrimoniales).\n\n3. Los otros hijos: si la donación afecta la parte que la ley les reserva a los demás herederos (la legítima), se puede reclamar cuando se abre la herencia.\n\n4. Dejalo claro: en la escritura conviene decir si es un adelanto de herencia o va con cargo a tu parte libre.\n\n5. Podés reservarte el uso: donás la nuda propiedad y te quedás con el usufructo, para seguir viviendo o alquilando mientras vivas.\n\n¿Estás pensando en dejarle algo en vida a tus hijos? Escribinos y vemos la mejor forma.\n\nFuente: DGI, \"Transmisión de inmueble mediante donación\"; Código Civil.\n\nEsc. Lorena Yasinsky · Escribanía en Punta del Este · WhatsApp 098 376 873\n\n#Donacion #Herencia #Escribania #PuntaDelEste #Uruguay"
   },
   {
@@ -37,8 +46,11 @@
    "hora": "19:00",
    "autor": "jose",
    "formato": "carrusel",
-   "estado": "pendiente",
-   "aviso": null,
+   "estado": "avisada",
+   "aviso": {
+    "hora": "2026-12-28T02:12:00Z",
+    "hilo": "1a2ba6a5f487c9f9"
+   },
    "texto": "¿Tenés un restorán, un bar o alquilás autos en Punta? Hasta el 30 de abril hay IVA cero para turistas no residentes. Y no se factura como muchos creen.\n\nEl Decreto 271/026 extiende la reducción total del IVA para personas físicas no residentes en operaciones realizadas entre el 15 de noviembre de 2026 y el 30 de abril de 2027.\n\nQué entra:\n• Servicios gastronómicos (restaurantes, bares, cafés).\n• Catering, fiestas y eventos.\n• Alquiler de vehículos sin chofer.\n\nCondición: el turista paga el total con tarjeta emitida en el exterior, o con transferencia desde el exterior a través de una entidad de cobranza uruguaya.\n\nSi sos el comercio: emitís el comprobante por el total, a consumo final y sin descuento. La rebaja la aplica después la administradora de la tarjeta. Y facturá por separado lo que no entra: si va todo junto, se pierde el beneficio.\n\n¿Tenés dudas con tu facturación de temporada? Escribinos.\n\nFuentes: Decreto 271/026 (IMPO); DGI, comunicación del 6/11/2026.\n\nCr. José Wasiluk · Contador en Maldonado y Punta del Este · WhatsApp 095 218 191\n\n#IVA #Turismo #Temporada #PuntaDelEste #Uruguay"
   },
   {
