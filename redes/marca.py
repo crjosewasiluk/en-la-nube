@@ -7,11 +7,15 @@ En los títulos, lo que va entre *asteriscos* sale en itálica dorada.
 import html
 import json
 import re
+import sys
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent
+sys.path.insert(0, str(RAIZ))
+from enero import PIEZAS  # noqa: E402
 TINTA, ORO, SUAVE = "#121319", "#765722", "#6A6457"
-AREA = {"jose": ("Contaduría", "095 218 191"), "lorena": ("Escribanía", "098 376 873")}
+TEL = {"jose": [("Contaduría", "095 218 191")], "lorena": [("Escribanía", "098 376 873")]}
+TEL["ambos"] = TEL["lorena"] + TEL["jose"]
 
 CARRUSELES = [{
     "id": "05-cierre-ejercicio", "autor": "jose",
@@ -26,7 +30,7 @@ CARRUSELES = [{
         ("Socios y bienes", "Retiros, préstamos y activos fijos, con respaldo.", "Lo que retiraron o prestaron los socios, y lo que la empresa compró o vendió."),
     ],
     "cierre": ("Contador en Maldonado", "¿Lo revisamos *juntos?*", "Escribinos esta semana y lo vemos antes del 31."),
-}]
+}] + [p for p in PIEZAS if p["formato"] == "carrusel"]
 
 CSS = f"""
 @font-face{{font-family:IS;src:url(../fuentes/instrument-serif-latin-400-normal.woff2)}}
@@ -48,6 +52,9 @@ q{{quotes:none;display:block;border-left:6px solid {ORO};padding:8px 0 12px 50px
 .tel{{margin-top:56px;background:#F8F4EB;border:2px solid #CDB98F;border-radius:10px;padding:36px 40px 30px}}
 .tel small{{display:block;font:500 23px/1 G;letter-spacing:2.4px;text-transform:uppercase;color:{SUAVE}}}
 .tel b{{display:block;font:400 88px/1 IS;letter-spacing:-2.5px;color:{ORO};margin-top:10px}}
+.tel+.tel{{margin-top:20px}}
+ol{{list-style:none;border-top:2px solid #DDD5C6}}
+li{{display:flex;justify-content:space-between;border-bottom:2px solid #DDD5C6;padding:27px 0 23px;font:39px/1.2 CP}} li b{{font-weight:400;color:{ORO}}}
 .pie{{position:absolute;left:131px;right:120px;bottom:62px;height:124px;border-top:2px solid #DDD5C6;display:flex;align-items:center;font:37px/1 IS;letter-spacing:-.6px}}
 .pie img{{width:62px;border-radius:50%}} .pie img+img{{margin-left:-20px;margin-right:22px}}
 .pie em{{font-style:normal;color:{ORO}}} .pie span{{margin-left:auto;font:500 24px/1 G;letter-spacing:.6px;color:{SUAVE}}}
@@ -57,6 +64,16 @@ q{{quotes:none;display:block;border-left:6px solid {ORO};padding:8px 0 12px 50px
 
 def rico(t):
     return re.sub(r"\*(.+?)\*", r"<i>\1</i>", html.escape(t))
+
+
+def medio(frase, texto):
+    if isinstance(frase, list):  # tabla "dato: valor"
+        return "<ol>" + "".join("<li><span>{}</span><b>{}</b></li>".format(*map(html.escape, f.split(": "))) for f in frase) + "</ol>"
+    return f"<q>{html.escape(frase)}</q><p>{html.escape(texto)}</p>"
+
+
+def telefonos(autor):
+    return "".join(f"<div class='tel'><small>WhatsApp · {a}</small><b>{t}</b></div>" for a, t in TEL[autor])
 
 
 def pagina(rotulo, n, total, cuerpo, clase=""):
@@ -72,11 +89,9 @@ def carrusel(c):
     yield pagina(c["rotulo"], 1, total, f"""<div class='caja' style='top:166px'><h1>{rico(c['titulo'])}</h1>
 <p style='margin-top:44px'>{html.escape(c['bajada'])}</p></div><img class='med' src='../medalla-{c['autor']}.png'>""", "tapa")
     for i, (rot, frase, texto) in enumerate(c["placas"], 1):
-        yield pagina(f"{i} · {rot}", i + 1, total, f"<div class='caja medio'><q>{html.escape(frase)}</q><p>{html.escape(texto)}</p></div>")
+        yield pagina(f"{i} · {rot}", i + 1, total, f"<div class='caja medio'>{medio(frase, texto)}</div>")
     rot, tit, texto = c["cierre"]
-    area, tel = AREA[c["autor"]]
-    yield pagina(rot, total, total, f"""<div class='caja medio'><h1>{rico(tit)}</h1><p style='margin-top:44px'>{html.escape(texto)}</p>
-<div class='tel'><small>WhatsApp · {area}</small><b>{tel}</b></div></div>""")
+    yield pagina(rot, total, total, f"""<div class='caja medio'><h1>{rico(tit)}</h1><p style='margin-top:44px'>{html.escape(texto)}</p>{telefonos(c["autor"])}</div>""")
 
 
 if __name__ == "__main__":

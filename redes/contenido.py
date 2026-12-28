@@ -597,7 +597,7 @@ Fuentes: MTSS; Ley 12.590.
             ("¿El turista paga IVA en el restorán?", "No, si es no residente y paga con tarjeta del exterior. Hasta el 30/4/2027."),
             ("¿Al zafral le toca aguinaldo?", "Sí, proporcional. Y licencia y salario vacacional."),
         ],
-        "texto": """Las 5 preguntas que más nos hicieron este verano en el estudio. ¿Cuál te sirvió?
+        "texto": """5 preguntas de verano, con respuesta corta. ¿Cuál te sirvió?
 
 1. ¿Mi hijo puede viajar con un poder general? No. Para el permiso de menor no se aceptan poderes generales.
 
