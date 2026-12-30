@@ -1,0 +1,1156 @@
+[
+ {
+  "fecha": "2026-12-29T13:00:00",
+  "uuid": "-4003910794312921703",
+  "tipo": "STORY",
+  "redes": [
+   "instagram"
+  ],
+  "estado": [
+   "PENDING"
+  ],
+  "texto": "",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-17288323761288807731.jpeg"
+  ],
+  "tapa": null,
+  "ia": false,
+  "audio": null
+ },
+ {
+  "fecha": "2026-12-29T13:01:00",
+  "uuid": "-370404734884295932",
+  "tipo": "STORY",
+  "redes": [
+   "instagram"
+  ],
+  "estado": [
+   "PENDING"
+  ],
+  "texto": "",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-8862796454926875404.jpeg"
+  ],
+  "tapa": null,
+  "ia": false,
+  "audio": null
+ },
+ {
+  "fecha": "2026-12-29T13:02:00",
+  "uuid": "-3269133027699375243",
+  "tipo": "STORY",
+  "redes": [
+   "instagram"
+  ],
+  "estado": [
+   "PENDING"
+  ],
+  "texto": "",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-14037298788319914050.jpeg"
+  ],
+  "tapa": null,
+  "ia": false,
+  "audio": null
+ },
+ {
+  "fecha": "2026-12-30T19:00:00",
+  "uuid": "5806026759219071692",
+  "tipo": "REEL",
+  "redes": [
+   "facebook",
+   "instagram"
+  ],
+  "estado": [
+   "PENDING",
+   "PENDING"
+  ],
+  "texto": "Encontraste la casa en Punta y te piden una seña. Antes de transferir, revisá esto.\n\nLa seña o reserva no te hace dueño. En Uruguay, el dominio se transmite con la escritura pública inscripta en el Registro de la Propiedad.\n\nAntes de pagar:\n1. Que el vendedor sea el titular y pueda vender. Se estudia el título.\n2. Certificados registrales: muestran si hay embargos, hipotecas o interdicciones.\n3. Deudas: contribución inmobiliaria al día y, si es propiedad horizontal, gastos comunes.\n4. El documento de reserva tiene que decir precio, plazo para escriturar y qué pasa con la seña si alguien se arrepiente.\n\nY si el pago va a ser en cuotas, la promesa de compraventa se puede inscribir en el Registro (Ley 8.733) para protegerte frente a terceros.\n\n¿Estás por señar? Escribinos antes, no después.\n\nEsc. Lorena Yasinsky · Escribanía en Punta del Este · WhatsApp 098 376 873\n\nVideo: Pavel Danilyuk y Alena Darmel / Pexels\n\n#Compraventa #Seña #Escribania #PuntaDelEste #Uruguay",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-14831900959406636553.mp4"
+  ],
+  "tapa": "https://static.metricool.com/planner/202612/7523402-file-9253927293671221022.jpeg",
+  "ia": false,
+  "audio": {
+   "audioId": "935855404812067",
+   "title": "Sun Salutations",
+   "displayArtist": "Sugartapes"
+  }
+ },
+ {
+  "fecha": "2026-12-31T11:00:00",
+  "uuid": "4029020967437879355",
+  "tipo": "STORY",
+  "redes": [
+   "instagram"
+  ],
+  "estado": [
+   "PENDING"
+  ],
+  "texto": "",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-12223216505603173730.jpeg"
+  ],
+  "tapa": null,
+  "ia": false,
+  "audio": null
+ },
+ {
+  "fecha": "2026-12-31T11:01:00",
+  "uuid": "-3537208652516275817",
+  "tipo": "STORY",
+  "redes": [
+   "instagram"
+  ],
+  "estado": [
+   "PENDING"
+  ],
+  "texto": "",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-741733662119428707.jpeg"
+  ],
+  "tapa": null,
+  "ia": false,
+  "audio": null
+ },
+ {
+  "fecha": "2026-12-31T13:00:00",
+  "uuid": "-787538226066993613",
+  "tipo": "STORY",
+  "redes": [
+   "instagram"
+  ],
+  "estado": [
+   "PENDING"
+  ],
+  "texto": "",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-1779658904645953766.jpeg"
+  ],
+  "tapa": null,
+  "ia": false,
+  "audio": null
+ },
+ {
+  "fecha": "2026-12-31T13:01:00",
+  "uuid": "-8260655521200455229",
+  "tipo": "STORY",
+  "redes": [
+   "instagram"
+  ],
+  "estado": [
+   "PENDING"
+  ],
+  "texto": "",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-13191345445658847303.jpeg"
+  ],
+  "tapa": null,
+  "ia": false,
+  "audio": null
+ },
+ {
+  "fecha": "2026-12-31T13:02:00",
+  "uuid": "-1398660406546644281",
+  "tipo": "STORY",
+  "redes": [
+   "instagram"
+  ],
+  "estado": [
+   "PENDING"
+  ],
+  "texto": "",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-16073978659507051585.jpeg"
+  ],
+  "tapa": null,
+  "ia": false,
+  "audio": null
+ },
+ {
+  "fecha": "2027-01-01T11:00:00",
+  "uuid": "6931752837769675582",
+  "tipo": "STORY",
+  "redes": [
+   "instagram"
+  ],
+  "estado": [
+   "PENDING"
+  ],
+  "texto": "",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-12882473711171610031.jpeg"
+  ],
+  "tapa": null,
+  "ia": false,
+  "audio": null
+ },
+ {
+  "fecha": "2027-01-01T11:01:00",
+  "uuid": "-4161847241008659537",
+  "tipo": "STORY",
+  "redes": [
+   "instagram"
+  ],
+  "estado": [
+   "PENDING"
+  ],
+  "texto": "",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-18253155170106934282.jpeg"
+  ],
+  "tapa": null,
+  "ia": false,
+  "audio": null
+ },
+ {
+  "fecha": "2027-01-04T19:00:00",
+  "uuid": "-2252032266300734469",
+  "tipo": "REEL",
+  "redes": [
+   "facebook",
+   "instagram"
+  ],
+  "estado": [
+   "PENDING",
+   "PENDING"
+  ],
+  "texto": "Si sos residente fiscal en Uruguay y tenés inversiones afuera, 2026 fue el primer año en que esas rentas pagan IRPF.\n\nDesde el 1º de enero de 2026 (Ley 20.446 y su reglamentación), el IRPF alcanza ciertas rentas de capital obtenidas en el exterior: intereses, dividendos y ganancias de inversiones, sea en forma directa o a través de entidades.\n\n• Tasa general: 12%.\n• Puede bajar a 8% cuando la retención la hace un agente residente en Uruguay.\n• Los anticipos de las rentas del segundo semestre de 2026 se pagan a comienzos de 2027. Si un agente ya te retuvo, no pagás anticipo.\n\nQué hacer ahora: juntá los estados de cuenta de 2026 de tus cuentas e inversiones del exterior. Con eso vemos qué está alcanzado y cuánto corresponde.\n\n¿Tenés inversiones afuera? Escribinos y lo revisamos.\n\nFuentes: Ley 20.446; DGI, \"IRPF: Rentas del exterior\"; EY Uruguay.\n\nCr. José Wasiluk · Contador en Maldonado y Punta del Este · WhatsApp 095 218 191\n\nVideo: ArtHouse Studio / Pexels\n\n#IRPF #RentasDelExterior #Impuestos #PuntaDelEste #Uruguay",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-12726339478879496627.mp4"
+  ],
+  "tapa": "https://static.metricool.com/planner/202612/7523402-file-15794594382842096336.jpeg",
+  "ia": false,
+  "audio": {
+   "audioId": "1969553887185917",
+   "title": "Sheesh (Instrumental)",
+   "displayArtist": "Sugartapes"
+  }
+ },
+ {
+  "fecha": "2027-01-05T13:00:00",
+  "uuid": "1184612540484437366",
+  "tipo": "STORY",
+  "redes": [
+   "instagram"
+  ],
+  "estado": [
+   "PENDING"
+  ],
+  "texto": "",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-10686321864734949662.jpeg"
+  ],
+  "tapa": null,
+  "ia": false,
+  "audio": null
+ },
+ {
+  "fecha": "2027-01-05T13:01:00",
+  "uuid": "6755743219555126118",
+  "tipo": "STORY",
+  "redes": [
+   "instagram"
+  ],
+  "estado": [
+   "PENDING"
+  ],
+  "texto": "",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-10649481637741687856.jpeg"
+  ],
+  "tapa": null,
+  "ia": false,
+  "audio": null
+ },
+ {
+  "fecha": "2027-01-05T13:02:00",
+  "uuid": "8580072274029659095",
+  "tipo": "STORY",
+  "redes": [
+   "instagram"
+  ],
+  "estado": [
+   "PENDING"
+  ],
+  "texto": "",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-16062435340117146057.jpeg"
+  ],
+  "tapa": null,
+  "ia": false,
+  "audio": null
+ },
+ {
+  "fecha": "2027-01-06T19:00:00",
+  "uuid": "-6849101085665770020",
+  "tipo": "POST",
+  "redes": [
+   "facebook",
+   "instagram"
+  ],
+  "estado": [
+   "PENDING",
+   "PENDING"
+  ],
+  "texto": "Día de Reyes: ¿y si el regalo es una propiedad? Antes de donarle un inmueble a un hijo, mirá esto.\n\n1. Es una donación: se hace por escritura pública ante escribano y se inscribe en el Registro.\n\n2. Paga impuesto: la donación de un inmueble está gravada por el ITP (Impuesto a las Transmisiones Patrimoniales).\n\n3. Los otros hijos: si la donación afecta la parte que la ley les reserva a los demás herederos (la legítima), se puede reclamar cuando se abre la herencia.\n\n4. Dejalo claro: en la escritura conviene decir si es un adelanto de herencia o va con cargo a tu parte libre.\n\n5. Podés reservarte el uso: donás la nuda propiedad y te quedás con el usufructo, para seguir viviendo o alquilando mientras vivas.\n\n¿Estás pensando en dejarle algo en vida a tus hijos? Escribinos y vemos la mejor forma.\n\nFuente: DGI, \"Transmisión de inmueble mediante donación\"; Código Civil.\n\nEsc. Lorena Yasinsky · Escribanía en Punta del Este · WhatsApp 098 376 873\n\n#Donacion #Herencia #Escribania #PuntaDelEste #Uruguay",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-10951241922382267950.jpeg",
+   "https://static.metricool.com/planner/202612/7523402-file-1424324898359719546.jpeg",
+   "https://static.metricool.com/planner/202612/7523402-file-7037625021747649606.jpeg",
+   "https://static.metricool.com/planner/202612/7523402-file-16331815073603466575.jpeg",
+   "https://static.metricool.com/planner/202612/7523402-file-12941293730422524251.jpeg",
+   "https://static.metricool.com/planner/202612/7523402-file-12189782721842375553.jpeg",
+   "https://static.metricool.com/planner/202612/7523402-file-11596983671527477319.jpeg"
+  ],
+  "tapa": null,
+  "ia": true,
+  "audio": null
+ },
+ {
+  "fecha": "2027-01-07T13:00:00",
+  "uuid": "1472592569969951842",
+  "tipo": "STORY",
+  "redes": [
+   "instagram"
+  ],
+  "estado": [
+   "PENDING"
+  ],
+  "texto": "",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-11901999436689390228.jpeg"
+  ],
+  "tapa": null,
+  "ia": false,
+  "audio": null
+ },
+ {
+  "fecha": "2027-01-07T13:01:00",
+  "uuid": "744374952269006684",
+  "tipo": "STORY",
+  "redes": [
+   "instagram"
+  ],
+  "estado": [
+   "PENDING"
+  ],
+  "texto": "",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-5361197712235773101.jpeg"
+  ],
+  "tapa": null,
+  "ia": false,
+  "audio": null
+ },
+ {
+  "fecha": "2027-01-07T13:02:00",
+  "uuid": "4781909445950065269",
+  "tipo": "STORY",
+  "redes": [
+   "instagram"
+  ],
+  "estado": [
+   "PENDING"
+  ],
+  "texto": "",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-4696743788822879653.jpeg"
+  ],
+  "tapa": null,
+  "ia": false,
+  "audio": null
+ },
+ {
+  "fecha": "2027-01-08T19:00:00",
+  "uuid": "-6057761214538366412",
+  "tipo": "POST",
+  "redes": [
+   "facebook",
+   "instagram"
+  ],
+  "estado": [
+   "PENDING",
+   "PENDING"
+  ],
+  "texto": "¿Tenés un restorán, un bar o alquilás autos en Punta? Hasta el 30 de abril los turistas no pagan IVA. Esto es lo que tenés que saber.\n\nEl Decreto 271/026 extiende la reducción total del IVA para personas físicas no residentes en operaciones realizadas entre el 15 de noviembre de 2026 y el 30 de abril de 2027.\n\nQué entra:\n• Servicios gastronómicos (restaurantes, bares, cafés).\n• Catering, fiestas y eventos.\n• Alquiler de vehículos sin chofer.\n\nCondición: el turista no residente paga con tarjeta emitida en el exterior.\n\nSi sos el comercio: esas operaciones se facturan sin IVA y se informan a la DGI con el código 413 (régimen general) o 423 (IVA mínimo). Y facturá por separado lo que no entra en el beneficio.\n\n¿Tenés dudas con tu facturación de temporada? Escribinos.\n\nFuentes: Decreto 271/026 (IMPO); DGI, comunicación del 6/11/2026.\n\nCr. José Wasiluk · Contador en Maldonado y Punta del Este · WhatsApp 095 218 191\n\n#IVA #Turismo #Temporada #PuntaDelEste #Uruguay",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-15517867016802854392.jpeg",
+   "https://static.metricool.com/planner/202612/7523402-file-1078993467897213739.jpeg",
+   "https://static.metricool.com/planner/202612/7523402-file-10034672516136174002.jpeg",
+   "https://static.metricool.com/planner/202612/7523402-file-1585761821055890540.jpeg",
+   "https://static.metricool.com/planner/202612/7523402-file-8852945745476357289.jpeg",
+   "https://static.metricool.com/planner/202612/7523402-file-13238917780534176446.jpeg",
+   "https://static.metricool.com/planner/202612/7523402-file-8980423895571692097.jpeg"
+  ],
+  "tapa": null,
+  "ia": true,
+  "audio": null
+ },
+ {
+  "fecha": "2027-01-09T13:00:00",
+  "uuid": "3960874368590038224",
+  "tipo": "STORY",
+  "redes": [
+   "instagram"
+  ],
+  "estado": [
+   "PENDING"
+  ],
+  "texto": "",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-3087909244852943206.jpeg"
+  ],
+  "tapa": null,
+  "ia": false,
+  "audio": null
+ },
+ {
+  "fecha": "2027-01-09T13:01:00",
+  "uuid": "-7110312935808415608",
+  "tipo": "STORY",
+  "redes": [
+   "instagram"
+  ],
+  "estado": [
+   "PENDING"
+  ],
+  "texto": "",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-15670031402845540465.jpeg"
+  ],
+  "tapa": null,
+  "ia": false,
+  "audio": null
+ },
+ {
+  "fecha": "2027-01-09T13:02:00",
+  "uuid": "3892777720403151668",
+  "tipo": "STORY",
+  "redes": [
+   "instagram"
+  ],
+  "estado": [
+   "PENDING"
+  ],
+  "texto": "",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-122403521139469251.jpeg"
+  ],
+  "tapa": null,
+  "ia": false,
+  "audio": null
+ },
+ {
+  "fecha": "2027-01-11T19:00:00",
+  "uuid": "5234092625655318433",
+  "tipo": "REEL",
+  "redes": [
+   "facebook",
+   "instagram"
+  ],
+  "estado": [
+   "PENDING",
+   "PENDING"
+  ],
+  "texto": "En verano se venden muchos autos. Si comprás uno usado, esto te evita heredar deudas ajenas.\n\n1. Que el vendedor figure como titular en el SUCIVE.\n2. Pedí el certificado SUCIVE: muestra si la patente y las multas están al día.\n3. Pedí el certificado registral: muestra si hay prendas o embargos.\n4. La compraventa va con firmas certificadas por escribano y se inscribe en el Registro de la Propiedad Mueble, sección Automotores.\n5. Después, el cambio de titularidad en la Intendencia.\n\n¿Y si vendés? Hasta que no se hace la transferencia seguís figurando como titular, y la patente y las multas te siguen llegando a vos.\n\n¿Comprás o vendés un auto? Escribinos y lo hacemos seguro.\n\nFuentes: Dirección General de Registros; SUCIVE.\n\nEsc. Lorena Yasinsky · Escribanía en Punta del Este · WhatsApp 098 376 873\n\nVideo: Antoni Shkraba / Pexels\n\n#Auto #Compraventa #Escribania #PuntaDelEste #Uruguay",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-18102318637032153891.mp4"
+  ],
+  "tapa": "https://static.metricool.com/planner/202612/7523402-file-12328000386625583782.jpeg",
+  "ia": false,
+  "audio": {
+   "audioId": "351866282607327",
+   "title": "Wildflowers",
+   "displayArtist": "Nick Gallant"
+  }
+ },
+ {
+  "fecha": "2027-01-12T13:00:00",
+  "uuid": "-5448297077988700791",
+  "tipo": "STORY",
+  "redes": [
+   "instagram"
+  ],
+  "estado": [
+   "PENDING"
+  ],
+  "texto": "",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-17946829207505940995.jpeg"
+  ],
+  "tapa": null,
+  "ia": false,
+  "audio": null
+ },
+ {
+  "fecha": "2027-01-12T13:01:00",
+  "uuid": "5315408785484041206",
+  "tipo": "STORY",
+  "redes": [
+   "instagram"
+  ],
+  "estado": [
+   "PENDING"
+  ],
+  "texto": "",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-12829555884037826808.jpeg"
+  ],
+  "tapa": null,
+  "ia": false,
+  "audio": null
+ },
+ {
+  "fecha": "2027-01-12T13:02:00",
+  "uuid": "-2061962971465563261",
+  "tipo": "STORY",
+  "redes": [
+   "instagram"
+  ],
+  "estado": [
+   "PENDING"
+  ],
+  "texto": "",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-6511737998881417540.jpeg"
+  ],
+  "tapa": null,
+  "ia": false,
+  "audio": null
+ },
+ {
+  "fecha": "2027-01-13T19:00:00",
+  "uuid": "-3979649271319607162",
+  "tipo": "POST",
+  "redes": [
+   "facebook",
+   "instagram"
+  ],
+  "estado": [
+   "PENDING",
+   "PENDING"
+  ],
+  "texto": "Cada factura electrónica que emitís o recibís llega a la DGI. ¿Tus números coinciden?\n\n• Desde el 1º de enero de 2025 son emisores electrónicos todos los contribuyentes de IVA, incluso los de IVA mínimo, salvo excepciones puntuales.\n• La facturación electrónica ya es el 98% de los comprobantes que se emiten en Uruguay, según la DGI.\n• El Plan de Gestión del Cumplimiento Tributario 2026-2027 apuesta a cruzar esa información con lo que informan terceros.\n• Y la DGI tiene un procedimiento para inhibir a los emisores de CFE con incumplimientos.\n\nQué cuidar este año:\n1. Que el IVA que declarás coincida con tus CFE.\n2. Que todo lo que vendés tenga su comprobante, también en temporada.\n3. Revisar las facturas que te emiten tus proveedores: si están mal, el problema también es tuyo.\n\n¿Querés que revisemos tu facturación? Escribinos.\n\nFuentes: DGI, Facturación electrónica; Plan de Gestión del Cumplimiento Tributario 2026-2027 (Res. 2358/2026).\n\nCr. José Wasiluk · Contador en Maldonado y Punta del Este · WhatsApp 095 218 191\n\n#FacturaElectronica #DGI #Contador #PuntaDelEste #Uruguay",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-5306374204404761946.jpeg",
+   "https://static.metricool.com/planner/202612/7523402-file-16967742376575751533.jpeg",
+   "https://static.metricool.com/planner/202612/7523402-file-4690856212643757099.jpeg",
+   "https://static.metricool.com/planner/202612/7523402-file-8045443387079822534.jpeg",
+   "https://static.metricool.com/planner/202612/7523402-file-6919251211140853780.jpeg",
+   "https://static.metricool.com/planner/202612/7523402-file-13608689901556541583.jpeg",
+   "https://static.metricool.com/planner/202612/7523402-file-5178806360439645313.jpeg"
+  ],
+  "tapa": null,
+  "ia": true,
+  "audio": null
+ },
+ {
+  "fecha": "2027-01-14T13:00:00",
+  "uuid": "-2110718785729900568",
+  "tipo": "STORY",
+  "redes": [
+   "instagram"
+  ],
+  "estado": [
+   "PENDING"
+  ],
+  "texto": "",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-11432698928221035945.jpeg"
+  ],
+  "tapa": null,
+  "ia": false,
+  "audio": null
+ },
+ {
+  "fecha": "2027-01-14T13:01:00",
+  "uuid": "831416456813956636",
+  "tipo": "STORY",
+  "redes": [
+   "instagram"
+  ],
+  "estado": [
+   "PENDING"
+  ],
+  "texto": "",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-6728651448024941438.jpeg"
+  ],
+  "tapa": null,
+  "ia": false,
+  "audio": null
+ },
+ {
+  "fecha": "2027-01-14T13:02:00",
+  "uuid": "6598132305984835097",
+  "tipo": "STORY",
+  "redes": [
+   "instagram"
+  ],
+  "estado": [
+   "PENDING"
+  ],
+  "texto": "",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-5698994378307823197.jpeg"
+  ],
+  "tapa": null,
+  "ia": false,
+  "audio": null
+ },
+ {
+  "fecha": "2027-01-15T19:00:00",
+  "uuid": "-2714447646888146626",
+  "tipo": "POST",
+  "redes": [
+   "facebook",
+   "instagram"
+  ],
+  "estado": [
+   "PENDING",
+   "PENDING"
+  ],
+  "texto": "¿Vivís en pareja hace años sin casarte? La ley igual te da derechos, pero hay que saber cómo funcionan.\n\n1. Después de 5 años de convivencia ininterrumpida, la unión concubinaria genera derechos y obligaciones (Ley 18.246).\n\n2. El reconocimiento judicial fija la fecha de inicio de la unión y qué bienes se compraron con esfuerzo o dinero común.\n\n3. Con el reconocimiento nace una sociedad de bienes, que se rige como la sociedad conyugal, salvo que pacten otro régimen.\n\n4. Son bienes propios lo que cada uno tenía antes y lo que recibe por herencia o donación.\n\n5. Pueden firmar capitulaciones concubinarias con separación de bienes: así la sociedad de bienes no nace.\n\n¿Por qué importa? Para comprar una casa, para una herencia, para una separación. Dejarlo claro evita problemas.\n\n¿Tenés dudas con tu caso? Escribinos.\n\nFuente: Ley 18.246 de Unión Concubinaria (IMPO).\n\nEsc. Lorena Yasinsky · Escribanía en Punta del Este · WhatsApp 098 376 873\n\n#Concubinato #Familia #Escribania #PuntaDelEste #Uruguay",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-8639539967093440387.jpeg",
+   "https://static.metricool.com/planner/202612/7523402-file-13842803007361761498.jpeg",
+   "https://static.metricool.com/planner/202612/7523402-file-8346013658083843830.jpeg",
+   "https://static.metricool.com/planner/202612/7523402-file-11149328470409554409.jpeg",
+   "https://static.metricool.com/planner/202612/7523402-file-12960921789930145392.jpeg",
+   "https://static.metricool.com/planner/202612/7523402-file-5687486220035650467.jpeg",
+   "https://static.metricool.com/planner/202612/7523402-file-2281876877419397814.jpeg"
+  ],
+  "tapa": null,
+  "ia": true,
+  "audio": null
+ },
+ {
+  "fecha": "2027-01-16T13:00:00",
+  "uuid": "3533603121437428751",
+  "tipo": "STORY",
+  "redes": [
+   "instagram"
+  ],
+  "estado": [
+   "PENDING"
+  ],
+  "texto": "",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-425943278752099730.jpeg"
+  ],
+  "tapa": null,
+  "ia": false,
+  "audio": null
+ },
+ {
+  "fecha": "2027-01-16T13:01:00",
+  "uuid": "-3513052071393607096",
+  "tipo": "STORY",
+  "redes": [
+   "instagram"
+  ],
+  "estado": [
+   "PENDING"
+  ],
+  "texto": "",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-15622084559984874628.jpeg"
+  ],
+  "tapa": null,
+  "ia": false,
+  "audio": null
+ },
+ {
+  "fecha": "2027-01-16T13:02:00",
+  "uuid": "-1941733589199272148",
+  "tipo": "STORY",
+  "redes": [
+   "instagram"
+  ],
+  "estado": [
+   "PENDING"
+  ],
+  "texto": "",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-14570276584591445075.jpeg"
+  ],
+  "tapa": null,
+  "ia": false,
+  "audio": null
+ },
+ {
+  "fecha": "2027-01-18T19:00:00",
+  "uuid": "-4365104169021652810",
+  "tipo": "REEL",
+  "redes": [
+   "facebook",
+   "instagram"
+  ],
+  "estado": [
+   "PENDING",
+   "PENDING"
+  ],
+  "texto": "¿Food truck, clases de surf, un puesto en la playa? Antes de abrir, elegí bien cómo vas a pagar impuestos.\n\n• Monotributo: para emprendimientos de pequeña dimensión. Si sos unipersonal, el tope es 183.000 UI de facturación al año. Tiene condiciones sobre la actividad y el local.\n\n• Literal E (pequeña empresa): hasta 305.000 UI de ventas al año. Paga IVA mínimo y no paga IRAE.\n\n• Régimen general: si superás esos topes, IVA e IRAE como cualquier empresa.\n\nLa UI se actualiza todos los días, así que el tope en pesos se mueve. Y a esto se suman los aportes a BPS.\n\n¿Vas a abrir algo este verano? Escribinos y vemos qué forma te conviene.\n\nFuentes: DGI; MIDES, Monotributo (información general).\n\nCr. José Wasiluk · Contador en Maldonado y Punta del Este · WhatsApp 095 218 191\n\nVideo: Gaby Lopez / Pexels\n\n#Emprendedores #Monotributo #Impuestos #PuntaDelEste #Uruguay",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-15042807780038281705.mp4"
+  ],
+  "tapa": "https://static.metricool.com/planner/202612/7523402-file-477266861098156048.jpeg",
+  "ia": false,
+  "audio": {
+   "audioId": "1033455569449469",
+   "title": "Peace",
+   "displayArtist": "LAVLO"
+  }
+ },
+ {
+  "fecha": "2027-01-19T13:00:00",
+  "uuid": "-4453177170511969910",
+  "tipo": "STORY",
+  "redes": [
+   "instagram"
+  ],
+  "estado": [
+   "PENDING"
+  ],
+  "texto": "",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-13874096408931311714.jpeg"
+  ],
+  "tapa": null,
+  "ia": false,
+  "audio": null
+ },
+ {
+  "fecha": "2027-01-19T13:01:00",
+  "uuid": "2751527103743282444",
+  "tipo": "STORY",
+  "redes": [
+   "instagram"
+  ],
+  "estado": [
+   "PENDING"
+  ],
+  "texto": "",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-18441494421114337948.jpeg"
+  ],
+  "tapa": null,
+  "ia": false,
+  "audio": null
+ },
+ {
+  "fecha": "2027-01-19T13:02:00",
+  "uuid": "-6531728137399218581",
+  "tipo": "STORY",
+  "redes": [
+   "instagram"
+  ],
+  "estado": [
+   "PENDING"
+  ],
+  "texto": "",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-2597355262834114703.jpeg"
+  ],
+  "tapa": null,
+  "ia": false,
+  "audio": null
+ },
+ {
+  "fecha": "2027-01-20T19:00:00",
+  "uuid": "-294173047180866579",
+  "tipo": "POST",
+  "redes": [
+   "facebook",
+   "instagram"
+  ],
+  "estado": [
+   "PENDING",
+   "PENDING"
+  ],
+  "texto": "Termina la temporada y empieza la búsqueda de alquiler anual. ¿Qué garantía vas a presentar?\n\nLas más usadas:\n1. CGN (Contaduría General de la Nación): Servicio de Garantía de Alquileres del Estado. Inquilino y propietario pagan una comisión mensual del 3% del alquiler.\n2. ANDA: servicio de garantía con un costo mensual de alrededor del 3% del alquiler.\n3. Seguros de alquiler: BSE y aseguradoras privadas. El del BSE cubre hasta 36 veces el alquiler (impagos, gastos comunes, daños).\n4. MVOT, Fondo de Garantía de Alquiler: con tope de alquiler y un depósito inicial.\n5. Depósito en garantía o fiador con propiedad.\n\nSea cual sea, el contrato tiene que decir qué garantía se presenta y qué cubre.\n\n¿Alquilás o vas a alquilar? Escribinos y revisamos el contrato.\n\nFuentes: gub.uy (CGN y MVOT, garantía de alquiler); BSE; Montevideo Portal.\n\nEsc. Lorena Yasinsky · Escribanía en Punta del Este · WhatsApp 098 376 873\n\n#Alquiler #Garantia #Escribania #PuntaDelEste #Uruguay",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-14635592744710747323.jpeg",
+   "https://static.metricool.com/planner/202612/7523402-file-10930764112376455347.jpeg",
+   "https://static.metricool.com/planner/202612/7523402-file-14121373056195553051.jpeg",
+   "https://static.metricool.com/planner/202612/7523402-file-4067017668355332321.jpeg",
+   "https://static.metricool.com/planner/202612/7523402-file-3418195365556037851.jpeg",
+   "https://static.metricool.com/planner/202612/7523402-file-9517694598385185569.jpeg",
+   "https://static.metricool.com/planner/202612/7523402-file-13300441036504711576.jpeg"
+  ],
+  "tapa": null,
+  "ia": true,
+  "audio": null
+ },
+ {
+  "fecha": "2027-01-21T13:00:00",
+  "uuid": "-9118610713114820427",
+  "tipo": "STORY",
+  "redes": [
+   "instagram"
+  ],
+  "estado": [
+   "PENDING"
+  ],
+  "texto": "",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-15400742648327446446.jpeg"
+  ],
+  "tapa": null,
+  "ia": false,
+  "audio": null
+ },
+ {
+  "fecha": "2027-01-21T13:01:00",
+  "uuid": "4881419345480927960",
+  "tipo": "STORY",
+  "redes": [
+   "instagram"
+  ],
+  "estado": [
+   "PENDING"
+  ],
+  "texto": "",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-12235561607021364102.jpeg"
+  ],
+  "tapa": null,
+  "ia": false,
+  "audio": null
+ },
+ {
+  "fecha": "2027-01-21T13:02:00",
+  "uuid": "-1396890910050860440",
+  "tipo": "STORY",
+  "redes": [
+   "instagram"
+  ],
+  "estado": [
+   "PENDING"
+  ],
+  "texto": "",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-11645234129930541613.jpeg"
+  ],
+  "tapa": null,
+  "ia": false,
+  "audio": null
+ },
+ {
+  "fecha": "2027-01-22T19:00:00",
+  "uuid": "1905050857144471410",
+  "tipo": "POST",
+  "redes": [
+   "facebook",
+   "instagram"
+  ],
+  "estado": [
+   "PENDING",
+   "PENDING"
+  ],
+  "texto": "¿Te descontaron más IRPF y no sabés por qué? Las franjas no están en pesos: están en BPC.\n\nLa BPC (Base de Prestaciones y Contribuciones) se actualiza cada enero por decreto. En 2026 fue $ 6.864.\n\n• Hasta 7 BPC por mes no se paga IRPF (en 2026, $ 48.048).\n• Después: 10% hasta 10 BPC, 15% hasta 15, 24% hasta 30, 25% hasta 50, 27% hasta 75, 31% hasta 115 y 36% por encima.\n\nCada tasa se aplica solo a la parte del sueldo que cae en esa franja, no a todo el sueldo.\n\nCuando sale la BPC del año, cambian los montos en pesos de cada franja. Revisá tu recibo de febrero.\n\n¿Querés saber cuánto te corresponde? Escribinos.\n\nFuentes: BPS, Valores escalas IRPF 2026; Decreto 11/026.\n\nCr. José Wasiluk · Contador en Maldonado y Punta del Este · WhatsApp 095 218 191\n\n#IRPF #Sueldos #BPC #PuntaDelEste #Uruguay",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-13263533765946471317.jpeg",
+   "https://static.metricool.com/planner/202612/7523402-file-1519026741818289994.jpeg",
+   "https://static.metricool.com/planner/202612/7523402-file-3503615461164545301.jpeg",
+   "https://static.metricool.com/planner/202612/7523402-file-10114856698528543145.jpeg",
+   "https://static.metricool.com/planner/202612/7523402-file-10077164080033173379.jpeg",
+   "https://static.metricool.com/planner/202612/7523402-file-11324668657992480014.jpeg",
+   "https://static.metricool.com/planner/202612/7523402-file-4141871232553838555.jpeg"
+  ],
+  "tapa": null,
+  "ia": true,
+  "audio": null
+ },
+ {
+  "fecha": "2027-01-23T13:00:00",
+  "uuid": "-6504712666795589053",
+  "tipo": "STORY",
+  "redes": [
+   "instagram"
+  ],
+  "estado": [
+   "PENDING"
+  ],
+  "texto": "",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-10768167901810040258.jpeg"
+  ],
+  "tapa": null,
+  "ia": false,
+  "audio": null
+ },
+ {
+  "fecha": "2027-01-23T13:01:00",
+  "uuid": "-152211345322783359",
+  "tipo": "STORY",
+  "redes": [
+   "instagram"
+  ],
+  "estado": [
+   "PENDING"
+  ],
+  "texto": "",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-3914052208518608459.jpeg"
+  ],
+  "tapa": null,
+  "ia": false,
+  "audio": null
+ },
+ {
+  "fecha": "2027-01-23T13:02:00",
+  "uuid": "-7121514430345032078",
+  "tipo": "STORY",
+  "redes": [
+   "instagram"
+  ],
+  "estado": [
+   "PENDING"
+  ],
+  "texto": "",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-16966275416096934517.jpeg"
+  ],
+  "tapa": null,
+  "ia": false,
+  "audio": null
+ },
+ {
+  "fecha": "2027-01-25T19:00:00",
+  "uuid": "8883332645999690154",
+  "tipo": "POST",
+  "redes": [
+   "facebook",
+   "instagram"
+  ],
+  "estado": [
+   "PENDING",
+   "PENDING"
+  ],
+  "texto": "Muchos venden cuando termina la temporada. Si es tu caso, empezá a ordenar los papeles ahora.\n\n1. Lo construido y los planos: lo que está hecho tiene que coincidir con lo aprobado por la Intendencia.\n2. Ampliaciones sin permiso: un cuarto, un parrillero o un cerramiento sin regularizar pueden trabar la venta o el crédito hipotecario del comprador.\n3. Plano de mensura: que esté al día y coincida con el terreno.\n4. Deudas: contribución inmobiliaria y tributos al día; en propiedad horizontal, también los gastos comunes.\n5. Empezá antes: regularizar lleva tiempo. Mejor tenerlo listo cuando aparezca el comprador.\n\n¿Pensás vender? Escribinos y revisamos la documentación.\n\nEsc. Lorena Yasinsky · Escribanía en Punta del Este · WhatsApp 098 376 873\n\n#VenderCasa #Inmuebles #Escribania #PuntaDelEste #Uruguay",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-17076034147343861536.jpeg",
+   "https://static.metricool.com/planner/202612/7523402-file-16666419062387777854.jpeg",
+   "https://static.metricool.com/planner/202612/7523402-file-365558591435030376.jpeg",
+   "https://static.metricool.com/planner/202612/7523402-file-17790921905032636992.jpeg",
+   "https://static.metricool.com/planner/202612/7523402-file-7379588036580538636.jpeg",
+   "https://static.metricool.com/planner/202612/7523402-file-16615863427885684394.jpeg",
+   "https://static.metricool.com/planner/202612/7523402-file-6130416762321383564.jpeg"
+  ],
+  "tapa": null,
+  "ia": true,
+  "audio": null
+ },
+ {
+  "fecha": "2027-01-26T13:00:00",
+  "uuid": "5868262093089361667",
+  "tipo": "STORY",
+  "redes": [
+   "instagram"
+  ],
+  "estado": [
+   "PENDING"
+  ],
+  "texto": "",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-1191390590477795038.jpeg"
+  ],
+  "tapa": null,
+  "ia": false,
+  "audio": null
+ },
+ {
+  "fecha": "2027-01-26T13:01:00",
+  "uuid": "-6346418594345893589",
+  "tipo": "STORY",
+  "redes": [
+   "instagram"
+  ],
+  "estado": [
+   "PENDING"
+  ],
+  "texto": "",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-7974416845266194805.jpeg"
+  ],
+  "tapa": null,
+  "ia": false,
+  "audio": null
+ },
+ {
+  "fecha": "2027-01-26T13:02:00",
+  "uuid": "2132344345463439654",
+  "tipo": "STORY",
+  "redes": [
+   "instagram"
+  ],
+  "estado": [
+   "PENDING"
+  ],
+  "texto": "",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-10065884758861001829.jpeg"
+  ],
+  "tapa": null,
+  "ia": false,
+  "audio": null
+ },
+ {
+  "fecha": "2027-01-27T19:00:00",
+  "uuid": "6613143422292281925",
+  "tipo": "REEL",
+  "redes": [
+   "facebook",
+   "instagram"
+  ],
+  "estado": [
+   "PENDING",
+   "PENDING"
+  ],
+  "texto": "Termina la temporada y se va tu empleado zafral. ¿Cuánto le tenés que pagar? Un ejemplo con números.\n\nSueldo nominal: $ 40.000 por mes. Trabajó 3 meses (diciembre, enero y febrero).\n\n• Aguinaldo: 1/12 de lo ganado. $ 120.000 / 12 = $ 10.000.\n• Licencia no gozada: 20 días por año, proporcional: 1,66 días por mes trabajado, 5 días. $ 40.000 / 30 × 5 = $ 6.667.\n• Salario vacacional: equivale al monto líquido de esos días de licencia.\n• Indemnización por despido: no corresponde si termina el plazo pactado. Puede corresponder si lo desvinculás antes.\n\nSon montos nominales, antes de aportes. Y no te olvides: la baja en BPS dentro de 5 días hábiles.\n\n¿Querés que te hagamos la liquidación? Escribinos.\n\nFuentes: MTSS; Ley 12.590.\n\nCr. José Wasiluk · Contador en Maldonado y Punta del Este · WhatsApp 095 218 191\n\nVideo: Seda Tunadağı / Pexels\n\n#Liquidacion #Temporada #Sueldos #PuntaDelEste #Uruguay",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-15724151554639784998.mp4"
+  ],
+  "tapa": "https://static.metricool.com/planner/202612/7523402-file-8086467321778341515.jpeg",
+  "ia": false,
+  "audio": {
+   "audioId": "1379743266787702",
+   "title": "Imagination",
+   "displayArtist": "Giulio Cercato"
+  }
+ },
+ {
+  "fecha": "2027-01-28T13:00:00",
+  "uuid": "6406484099902622451",
+  "tipo": "STORY",
+  "redes": [
+   "instagram"
+  ],
+  "estado": [
+   "PENDING"
+  ],
+  "texto": "",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-13312155578731372897.jpeg"
+  ],
+  "tapa": null,
+  "ia": false,
+  "audio": null
+ },
+ {
+  "fecha": "2027-01-28T13:01:00",
+  "uuid": "-7041201192004663427",
+  "tipo": "STORY",
+  "redes": [
+   "instagram"
+  ],
+  "estado": [
+   "PENDING"
+  ],
+  "texto": "",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-14180106240885270427.jpeg"
+  ],
+  "tapa": null,
+  "ia": false,
+  "audio": null
+ },
+ {
+  "fecha": "2027-01-28T13:02:00",
+  "uuid": "6436649443295576731",
+  "tipo": "STORY",
+  "redes": [
+   "instagram"
+  ],
+  "estado": [
+   "PENDING"
+  ],
+  "texto": "",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-12788895991372728765.jpeg"
+  ],
+  "tapa": null,
+  "ia": false,
+  "audio": null
+ },
+ {
+  "fecha": "2027-01-29T19:00:00",
+  "uuid": "-3987745505463677901",
+  "tipo": "REEL",
+  "redes": [
+   "facebook",
+   "instagram"
+  ],
+  "estado": [
+   "PENDING",
+   "PENDING"
+  ],
+  "texto": "Las 5 preguntas que más nos hicieron este verano en el estudio. ¿Cuál te sirvió?\n\n1. ¿Mi hijo puede viajar con un poder general? No. Para el permiso de menor no se aceptan poderes generales.\n\n2. ¿La DGI ve mis alquileres de Airbnb? Sí. Desde julio de 2026 las plataformas informan cada trimestre.\n\n3. ¿Con la seña ya soy dueño? No. Recién con la escritura pública inscripta en el Registro.\n\n4. ¿El turista paga IVA en el restorán? No, si es no residente y paga con tarjeta emitida en el exterior. Hasta el 30 de abril de 2027.\n\n5. ¿Al trabajador zafral le corresponde aguinaldo? Sí, proporcional. Y también licencia y salario vacacional.\n\n¿Te quedó alguna pregunta? Dejala en los comentarios y la respondemos.\n\nEsc. Lorena Yasinsky · WhatsApp 098 376 873\nCr. José Wasiluk · WhatsApp 095 218 191\nWasiluk Yasinsky & Asociados · Punta del Este\n\nVideo: manu gvzman y Gaby Lopez / Pexels\n\n#PreguntasFrecuentes #Escribania #Contador #PuntaDelEste #Uruguay",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-17740287379800406633.mp4"
+  ],
+  "tapa": "https://static.metricool.com/planner/202612/7523402-file-16938635811332906607.jpeg",
+  "ia": false,
+  "audio": {
+   "audioId": "2263439694405407",
+   "title": "Golden Ascent",
+   "displayArtist": "Afterlight"
+  }
+ },
+ {
+  "fecha": "2027-01-30T13:00:00",
+  "uuid": "-3587117558192257640",
+  "tipo": "STORY",
+  "redes": [
+   "instagram"
+  ],
+  "estado": [
+   "PENDING"
+  ],
+  "texto": "",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-11736030635322473102.jpeg"
+  ],
+  "tapa": null,
+  "ia": false,
+  "audio": null
+ },
+ {
+  "fecha": "2027-01-30T13:01:00",
+  "uuid": "-8492772111525130687",
+  "tipo": "STORY",
+  "redes": [
+   "instagram"
+  ],
+  "estado": [
+   "PENDING"
+  ],
+  "texto": "",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-12012092644460803832.jpeg"
+  ],
+  "tapa": null,
+  "ia": false,
+  "audio": null
+ },
+ {
+  "fecha": "2027-01-30T13:02:00",
+  "uuid": "-3064216395353013174",
+  "tipo": "STORY",
+  "redes": [
+   "instagram"
+  ],
+  "estado": [
+   "PENDING"
+  ],
+  "texto": "",
+  "medios": [
+   "https://static.metricool.com/planner/202612/7523402-file-14615913395359850037.jpeg"
+  ],
+  "tapa": null,
+  "ia": false,
+  "audio": null
+ }
+]
